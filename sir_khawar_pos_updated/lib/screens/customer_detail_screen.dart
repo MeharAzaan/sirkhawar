@@ -1146,5 +1146,8 @@ class _CustomerDetailScreenState extends State<CustomerDetailScreen>
       return AppColors.textPrimary;
     }
     return accentColor;
+
+
+    
   }
 }
